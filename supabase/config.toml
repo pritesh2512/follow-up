@@ -1,0 +1,7 @@
+[project]
+# Replace with your actual Supabase project ref
+# Found at: https://supabase.com/dashboard/project/<ref>/settings/general
+id = "<YOUR_PROJECT_REF>"
+
+[functions.daily-sales-briefing]
+verify_jwt = false
