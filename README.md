@@ -26,7 +26,7 @@ supabase link --project-ref <YOUR_PROJECT_REF>
 ### 3. Set secrets
 
 ```bash
-supabase secrets set CRM_API_KEY="fu_3bfa490d2e96c8f595531a916209baef0aad9c7fc7df95649a6d9a38df4f6ca1"
+supabase secrets set CRM_API_KEY="your-crm-api-key"
 supabase secrets set SLACK_BOT_TOKEN="xoxb-your-slack-bot-token"
 supabase secrets set GRANOLA_API_KEY="your-granola-api-key"
 
