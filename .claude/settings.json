@@ -1,0 +1,10 @@
+{
+  "allowedTools": [
+    "mcp__Maven__follow_ups",
+    "mcp__Maven__get_record",
+    "mcp__Granola__get_meetings",
+    "mcp__Granola__search_meetings",
+    "mcp__Slack__slack_send_message",
+    "mcp__Slack__slack_search_channels"
+  ]
+}
